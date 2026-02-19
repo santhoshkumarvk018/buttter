@@ -1,252 +1,313 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Surprise for Butter | Valentine's Day</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@100..900&display=swap"
-        rel="stylesheet">
-</head>
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
 
-<body>
+  <body>
     <div id="sparkle-container"></div>
     <div class="loader">
-        <div class="heart-container">
-            <svg viewBox="0 0 32 29.6">
-                <path
-                    d="M23.6,0c-3.4,0-6.3,2.7-7.6,5.6C14.7,2.7,11.8,0,8.4,0C3.8,0,0,3.8,0,8.4c0,9.4,16,21.2,16,21.2s16-11.8,16-21.2C32,3.8,28.2,0,23.6,0z" />
-            </svg>
-        </div>
+      <div class="heart-container">
+        <svg viewBox="0 0 32 29.6">
+          <path
+            d="M23.6,0c-3.4,0-6.3,2.7-7.6,5.6C14.7,2.7,11.8,0,8.4,0C3.8,0,0,3.8,0,8.4c0,9.4,16,21.2,16,21.2s16-11.8,16-21.2C32,3.8,28.2,0,23.6,0z"
+          />
+        </svg>
+      </div>
     </div>
 
     <!-- Playful Welcome Screen -->
     <div id="welcome-overlay" class="welcome-screen">
-        <div class="welcome-content">
-            <div class="floating-sloth-icon">🦥</div>
-            <h1 class="welcome-title">Wait a second, Butter!</h1>
-            <p>I have a special surprise for you, but you have to catch the 'OK' button first! 😉</p>
-            <div class="button-container">
-                <button id="runaway-btn" class="runaway-button">OK</button>
-            </div>
+      <div class="welcome-content">
+        <div class="floating-sloth-icon">🦥</div>
+        <h1 class="welcome-title">Wait a second, Butter!</h1>
+        <p>
+          I have a special surprise for you, but you have to catch the 'OK'
+          button first! 😉
+        </p>
+        <div class="button-container">
+          <button id="runaway-btn" class="runaway-button">OK</button>
         </div>
+      </div>
     </div>
 
     <!-- Navigation Bar (Hidden initially) -->
     <nav id="main-nav" class="hidden-nav">
-        <ul>
-            <li><a href="#hero">Home</a></li>
-            <li><a href="#sloths">Sloths</a></li>
-            <li><a href="#nila">Nila</a></li>
-            <li><a href="#poetry">Poetry</a></li>
-            <li><a href="#secret-zone">Surprise</a></li>
-            <li><a href="#love-jar">Jar</a></li>
-        </ul>
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#sloths">Sloths</a></li>
+        <li><a href="#nila">Nila</a></li>
+        <li><a href="#poetry">Poetry</a></li>
+        <li><a href="#secret-zone">Surprise</a></li>
+        <li><a href="#love-jar">Jar</a></li>
+      </ul>
     </nav>
 
     <main id="main-content" class="hidden">
-        <!-- Floating Particles Container -->
-        <div id="particles-js"></div>
+      <!-- Floating Particles Container -->
+      <div id="particles-js"></div>
 
-        <!-- Hero Section -->
-        <section class="hero" id="hero">
-            <div class="hero-content">
-                <h2 class="sub-title">Happy Valentine's Day</h2>
-                <h1 class="main-title">To My Dearest <span class="highlight">Butter</span></h1>
-                <p class="tagline">You are the lavender in my garden, the light in my life.</p>
-                <div class="scroll-indicator">
-                    <span>Scroll to explore our love</span>
-                    <div class="arrow"></div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Sloth Sanctuary -->
-        <section class="sloth-sanctuary" id="sloths">
-            <div class="glass-card">
-                <h2 class="sloth-title">Butter's Sloth Sanctuary 🦥</h2>
-                <div class="sloth-grid">
-                    <div class="sloth-card" onclick="triggerSlothHug(this)">
-                        <div class="sloth-emoji">🦥</div>
-                        <h3>Nap King</h3>
-                        <p>Just like Butter, I love my sleep!</p>
-                    </div>
-                    <div class="sloth-card" onclick="triggerSlothHug(this)">
-                        <div class="sloth-emoji">🧸</div>
-                        <h3>Cozy vibes</h3>
-                        <p>Infinite hugs for Butter.</p>
-                    </div>
-                    <div class="sloth-card" onclick="triggerSlothHug(this)">
-                        <div class="sloth-emoji">🌿</div>
-                        <h3>Slow & Steady</h3>
-                        <p>My love for you grows slowly but surely.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Message Section -->
-        <section class="message">
-            <div class="glass-card">
-                <h2>A Special Note</h2>
-                <p>Every moment with you is like a dream. Your name, <strong>Butter</strong>, is as sweet as you are,
-                    and my heart beats only for you. This lavender sanctuary is a small token of my immense love for
-                    you.</p>
-            </div>
-        </section>
-
-        <!-- Our Story Section -->
-        <section class="story">
-            <div class="gallery">
-                <div class="gallery-item" data-text="Sweetest Memory">
-                    <img src="assets/images/sloth_heart.png" alt="Cute Sloth with Heart">
-                </div>
-                <div class="gallery-item" data-text="Endless Love">
-                    <img src="assets/images/sloth_hanging.png" alt="Sloth Hanging in Lavender">
-                </div>
-                <div class="gallery-item" data-text="Beautiful Butter">
-                    <img src="assets/images/lavender_dream.png" alt="Lavender Dream">
-                </div>
-            </div>
-        </section>
-
-        <!-- Nila (Moon) Section -->
-        <section class="nila-poetry" id="nila">
-            <div class="glass-card moon-theme">
-                <div class="moon-icon">🌙</div>
-                <h2 class="tamil-title">வெண்ணிலா (Vennila )</h2>
-                <div class="kavithai">
-                    <p>"வானில் உதிக்கும் வெண்ணிலா தேய்ந்து மறையும்...<br>என் நெஞ்சில் உதித்த <strong>வெண்ணிலா
-                        </strong> என்றும் முழுமதியாய் ஜொலிக்கும்!"</p>
-                    <p class="translation">(The white moon in the sky wanes and fades, but the 'Vennila Devi' in my
-                        heart shines as a full moon forever!)</p>
-                </div>
-                <div class="kavithai" style="margin-top: 2rem;">
-                    <p>"பெயரிலேயே நிலவை வைத்திருக்கும் என் பேரழகியே,<br>உன் புன்னகை தான் என் வாழ்வின் ஒளி!"</p>
-                    <p class="translation">(My beautiful queen who carries the moon in her very name, your smile is the
-                        light of my life!)</p>
-                </div>
-                <div class="thirukkural moon-kural">
-                    <h3>திருக்குறள் (Thirukkural)</h3>
-                    <p class="kural">"மதியுள் மறுவும்போல என்னுள்<br>நிதியுள் நின்றாய் நீ."</p>
-                    <p class="kural-mean">வானத்து நிலவில் களங்கம் இருப்பது போல் என்னிலும் குறைகள் இருக்கலாம், ஆனால் நீ
-                        என் வாழ்வின் பெரும் செல்வமாய் நிறைந்திருக்கிறாய்.</p>
-                    <p class="translation">(Like the mark on the moon, I may have flaws, but you remain the greatest
-                        treasure of my life.)</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Tamil Poetry Section -->
-        <section class="tamil-poetry" id="poetry">
-            <div class="glass-card">
-                <h2 class="tamil-title">காதல் கவிதைகள் (Love Poetry)</h2>
-                <div class="kavithai">
-                    <p>"உலகிலேயே அதி அழகான பூ எது என்று கேட்டால்,<br>உன் புன்னகை என்று சொல்வேன்!"</p>
-                    <p class="translation">(If asked which is the most beautiful flower in the world, I'd say it's your
-                        smile!)</p>
-                </div>
-                <div class="thirukkural">
-                    <h3>திருக்குறள் (Thirukkural)</h3>
-                    <p class="kural">"கண்ணுள்ளின்ப் புல்லார் இமைப்பிறிப் பாற்றார்<br>அண்ணலார் கண்ணே உளார்."</p>
-                    <p class="kural-mean">அவர் என் கண்ணினுள்ளே நிற்கின்றார்; ஆதலால் யான் இமைக்க மாட்டேன்; இமைத்தால் அவர்
-                        மறைந்து விடுவார்.</p>
-                    <p class="translation">(He is inside my eyes; hence I will not blink; if I blink, he will be
-                        hidden.)</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Secret Timer Section -->
-        <section class="secret-surprise" id="secret-zone">
-            <div class="glass-card">
-                <h2>A Special Surprise Awaits...</h2>
-                <p>True love takes time. Please wait for the heart to fill.</p>
-                <div class="timer-container">
-                    <div id="countdown-circle">
-                        <svg>
-                            <circle r="40" cx="50" cy="50"></circle>
-                        </svg>
-                        <div id="timer-text">60</div>
-                    </div>
-                </div>
-                <div id="surprise-reveal" class="hidden-surprise">
-                    <h3 class="gold-text">You are my everything, Butter! 🕊️</h3>
-                    <p>This message was hidden until now to show you that my love for you waits for no time, yet grows
-                        every second.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Countdown/Counter Section -->
-        <section class="counter">
-            <div class="glass-card">
-                <h3>Every second counts with you</h3>
-                <div id="heart-counter">0</div>
-                <p>reasons why I love you (and counting...)</p>
-            </div>
-        </section>
-
-        <!-- Love Note Jar Section -->
-        <section class="love-jar-section">
-            <div class="glass-card">
-                <h2>Butter's Message Jar 🍯</h2>
-                <p>Click the jar to pick a sweet note!</p>
-                <div class="jar-container" id="love-jar">
-                    <div class="jar">
-                        <div class="jar-lid"></div>
-                        <div class="jar-body">
-                            <div class="jar-label">Love Notes</div>
-                        </div>
-                    </div>
-                </div>
-                <div id="note-display" class="note-popup">
-                    <p id="note-text"></p>
-                    <button id="close-note-btn">Close</button>
-                </div>
-            </div>
-        </section>
-
-        <!-- Scratch & Reveal Section -->
-        <section class="scratch-cards">
-            <div class="glass-card">
-                <h2>Scratch to Reveal... ✨</h2>
-                <div class="scratch-grid">
-                    <div class="scratch-card-container">
-                        <div class="scratch-content">You are my sun, moon, and all my stars.</div>
-                        <canvas class="scratch-canvas" data-message="You are my sun, moon, and all my stars."></canvas>
-                    </div>
-                    <div class="scratch-card-container">
-                        <div class="scratch-content">Every day with you is a new adventure.</div>
-                        <canvas class="scratch-canvas" data-message="Every day with you is a new adventure."></canvas>
-                    </div>
-                    <div class="scratch-card-container">
-                        <div class="scratch-content">You're the 'Butter' to my bread!</div>
-                        <canvas class="scratch-canvas" data-message="You're the 'Butter' to my bread!"></canvas>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Music Player Widget -->
-        <div class="music-widget">
-            <button id="music-toggle" title="Play Music">🎵</button>
-            <audio id="bg-music" loop>
-                <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
-            </audio>
+      <!-- Hero Section -->
+      <section class="hero" id="hero">
+        <div class="hero-content">
+          <h2 class="sub-title">Happy Valentine's Day</h2>
+          <h1 class="main-title">
+            To My Dearest <span class="highlight">Butter</span>
+          </h1>
+          <p class="tagline">
+            You are the lavender in my garden, the light in my life.
+          </p>
+          <div class="scroll-indicator">
+            <span>Scroll to explore our love</span>
+            <div class="arrow"></div>
+          </div>
         </div>
+      </section>
 
-        <footer>
-            <p>Made with ❤️ specifically for Butter</p>
-        </footer>
+      <!-- Sloth Sanctuary -->
+      <section class="sloth-sanctuary" id="sloths">
+        <div class="glass-card">
+          <h2 class="sloth-title">Butter's Sloth Sanctuary 🦥</h2>
+          <div class="sloth-grid">
+            <div class="sloth-card" onclick="triggerSlothHug(this)">
+              <div class="sloth-emoji">🦥</div>
+              <h3>Nap King</h3>
+              <p>Just like Butter, I love my sleep!</p>
+            </div>
+            <div class="sloth-card" onclick="triggerSlothHug(this)">
+              <div class="sloth-emoji">🧸</div>
+              <h3>Cozy vibes</h3>
+              <p>Infinite hugs for Butter.</p>
+            </div>
+            <div class="sloth-card" onclick="triggerSlothHug(this)">
+              <div class="sloth-emoji">🌿</div>
+              <h3>Slow & Steady</h3>
+              <p>My love for you grows slowly but surely.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Message Section -->
+      <section class="message">
+        <div class="glass-card">
+          <h2>A Special Note</h2>
+          <p>
+            Every moment with you is like a dream. Vennila ,
+            <strong>Butter</strong>, is as sweet as you are, and my heart beats
+            only for you. This lavender sanctuary is a small token of my immense
+            love for you.
+          </p>
+        </div>
+      </section>
+
+      <!-- Our Story Section -->
+      <section class="story">
+        <div class="gallery">
+          <div class="gallery-item" data-text="Sweetest Memory">
+            <img
+              src="assets/images/sloth_heart.png"
+              alt="Cute Sloth with Heart"
+            />
+          </div>
+          <div class="gallery-item" data-text="Endless Love">
+            <img
+              src="assets/images/sloth_hanging.png"
+              alt="Sloth Hanging in Lavender"
+            />
+          </div>
+          <div class="gallery-item" data-text="Beautiful Butter">
+            <img src="assets/images/lavender_dream.png" alt="Lavender Dream" />
+          </div>
+        </div>
+      </section>
+
+      <!-- Nila (Moon) Section -->
+      <section class="nila-poetry" id="nila">
+        <div class="glass-card moon-theme">
+          <div class="moon-icon">🌙</div>
+          <h2 class="tamil-title">வெண்ணிலா (Vennila )</h2>
+          <div class="kavithai">
+            <p>
+              "வானில் உதிக்கும் வெண்ணிலா தேய்ந்து மறையும்...<br />என் நெஞ்சில்
+              உதித்த <strong>வெண்ணிலா </strong> என்றும் முழுமதியாய் ஜொலிக்கும்!"
+            </p>
+            <p class="translation">
+              (The white moon in the sky wanes and fades, but the 'Vennila Devi'
+              in my heart shines as a full moon forever!)
+            </p>
+          </div>
+          <div class="kavithai" style="margin-top: 2rem">
+            <p>
+              "பெயரிலேயே நிலவை வைத்திருக்கும் என் பேரழகியே,<br />உன் புன்னகை
+              தான் என் வாழ்வின் ஒளி!"
+            </p>
+            <p class="translation">
+              (My beautiful queen who carries the moon in her very name, your
+              smile is the light of my life!)
+            </p>
+          </div>
+          <div class="thirukkural moon-kural">
+            <h3>திருக்குறள் (Thirukkural)</h3>
+            <p class="kural">
+              "மதியுள் மறுவும்போல என்னுள்<br />நிதியுள் நின்றாய் நீ."
+            </p>
+            <p class="kural-mean">
+              வானத்து நிலவில் களங்கம் இருப்பது போல் என்னிலும் குறைகள்
+              இருக்கலாம், ஆனால் நீ என் வாழ்வின் பெரும் செல்வமாய்
+              நிறைந்திருக்கிறாய்.
+            </p>
+            <p class="translation">
+              (Like the mark on the moon, I may have flaws, but you remain the
+              greatest treasure of my life.)
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tamil Poetry Section -->
+      <section class="tamil-poetry" id="poetry">
+        <div class="glass-card">
+          <h2 class="tamil-title">காதல் கவிதைகள் (Love Poetry)</h2>
+          <div class="kavithai">
+            <p>
+              "உலகிலேயே அதி அழகான பூ எது என்று கேட்டால்,<br />உன் புன்னகை என்று
+              சொல்வேன்!"
+            </p>
+            <p class="translation">
+              (If asked which is the most beautiful flower in the world, I'd say
+              it's your smile!)
+            </p>
+          </div>
+          <div class="thirukkural">
+            <h3>திருக்குறள் (Thirukkural)</h3>
+            <p class="kural">
+              "கண்ணுள்ளின்ப் புல்லார் இமைப்பிறிப் பாற்றார்<br />அண்ணலார் கண்ணே
+              உளார்."
+            </p>
+            <p class="kural-mean">
+              அவர் என் கண்ணினுள்ளே நிற்கின்றார்; ஆதலால் யான் இமைக்க மாட்டேன்;
+              இமைத்தால் அவர் மறைந்து விடுவார்.
+            </p>
+            <p class="translation">
+              (He is inside my eyes; hence I will not blink; if I blink, he will
+              be hidden.)
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Secret Timer Section -->
+      <section class="secret-surprise" id="secret-zone">
+        <div class="glass-card">
+          <h2>A Special Surprise Awaits...</h2>
+          <p>True love takes time. Please wait for the heart to fill.</p>
+          <div class="timer-container">
+            <div id="countdown-circle">
+              <svg>
+                <circle r="40" cx="50" cy="50"></circle>
+              </svg>
+              <div id="timer-text">60</div>
+            </div>
+          </div>
+          <div id="surprise-reveal" class="hidden-surprise">
+            <h3 class="gold-text">You are my everything, Butter! 🕊️</h3>
+            <p>
+              This message was hidden until now to show you that my love for you
+              waits for no time, yet grows every second.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Countdown/Counter Section -->
+      <section class="counter">
+        <div class="glass-card">
+          <h3>Every second counts with you</h3>
+          <div id="heart-counter">0</div>
+          <p>reasons why I love you (and counting...)</p>
+        </div>
+      </section>
+
+      <!-- Love Note Jar Section -->
+      <section class="love-jar-section">
+        <div class="glass-card">
+          <h2>Butter's Message Jar 🍯</h2>
+          <p>Click the jar to pick a sweet note!</p>
+          <div class="jar-container" id="love-jar">
+            <div class="jar">
+              <div class="jar-lid"></div>
+              <div class="jar-body">
+                <div class="jar-label">Love Notes</div>
+              </div>
+            </div>
+          </div>
+          <div id="note-display" class="note-popup">
+            <p id="note-text"></p>
+            <button id="close-note-btn">Close</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Scratch & Reveal Section -->
+      <section class="scratch-cards">
+        <div class="glass-card">
+          <h2>Scratch to Reveal... ✨</h2>
+          <div class="scratch-grid">
+            <div class="scratch-card-container">
+              <div class="scratch-content">
+                You are my sun, moon, and all my stars.
+              </div>
+              <canvas
+                class="scratch-canvas"
+                data-message="You are my sun, moon, and all my stars."
+              ></canvas>
+            </div>
+            <div class="scratch-card-container">
+              <div class="scratch-content">
+                Every day with you is a new adventure.
+              </div>
+              <canvas
+                class="scratch-canvas"
+                data-message="Every day with you is a new adventure."
+              ></canvas>
+            </div>
+            <div class="scratch-card-container">
+              <div class="scratch-content">
+                You're the 'Butter' to my bread!
+              </div>
+              <canvas
+                class="scratch-canvas"
+                data-message="You're the 'Butter' to my bread!"
+              ></canvas>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Music Player Widget -->
+      <div class="music-widget">
+        <button id="music-toggle" title="Play Music">🎵</button>
+        <audio id="bg-music">
+          <!-- Source will be set by JS -->
+        </audio>
+      </div>
+
+      <footer>
+        <p>Made with ❤️ specifically for Butter</p>
+      </footer>
     </main>
 
     <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
     <script src="main.js"></script>
-</body>
-
+  </body>
 </html>
